@@ -113,5 +113,3 @@ An end-to-end user onboarding platform leveraging layered software verification 
 * **Stack:** Node.js, AWS (S3, DynamoDB, SES)
 * **Highlight:** Programmed distributed storage hooks and decoupled simple email notifications for highly parallel user execution.
 
--
-
