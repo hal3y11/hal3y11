@@ -113,9 +113,5 @@ An end-to-end user onboarding platform leveraging layered software verification 
 * **Stack:** Node.js, AWS (S3, DynamoDB, SES)
 * **Highlight:** Programmed distributed storage hooks and decoupled simple email notifications for highly parallel user execution.
 
----
+-
 
-## 📊 GitHub Contribution Metrics
-<p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=_hal3y_11&theme=radical" alt="Heliya's Streak Stats" width="100%" />
-</p>
